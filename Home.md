@@ -1,1 +1,1 @@
-[H.O.C 18]()
+[H.O.C 18](https://github.com/sssex18/mnhawiseplay/wiki/hoc_18)
