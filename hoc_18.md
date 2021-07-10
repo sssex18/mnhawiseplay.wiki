@@ -1,1 +1,1 @@
-[HARD - VIEW MORE AT TWITTER @HOC_18](https://gitcdn.link/repo/sssex18/hls/main/HARD%20-%20VIEW%20MORE%20AT%20TWITTER%20@HOC_18/file.m3u8)
+[HARD - VIEW MORE AT TWITTER @HOC_18](https://raw.githubusercontent.com/sssex18/hls/main/01/file.m3u8)
